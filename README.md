@@ -69,9 +69,4 @@ python train.py
 ├── .gitignore
 └── README.md
 
-（本地文件，不入库）
-├── Data/                     # NGSIM 官方原始下载
-├── trajectories-*.csv        # 训练用轨迹数据
-├── checkpoints_time_split/   # 模型权重与日志
-└── archive/                  # 旧版代码归档
 ```
