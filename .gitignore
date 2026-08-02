@@ -1,0 +1,24 @@
+# ---- Python 缓存 ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# ---- 数据（体积过大，不入库；单文件 113MB 超出 GitHub 100MB 限制）----
+Data/
+*.csv
+*.txt
+
+# ---- 模型权重与训练产物 ----
+checkpoints_time_split/
+*.pt
+*.pth
+*.onnx
+
+# ---- 图片输出 ----
+plots/
+*.png
+
+# ---- 旧代码归档（仅本地保留）----
+archive/
